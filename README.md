@@ -1,4 +1,4 @@
-<img src="docs/images/banner.svg" alt="Magis Housing Bot" width="100%">
+<img src="docs/images/header.jpg" alt="A row of Dutch brick houses at dusk, with a light on in one empty room" width="100%">
 
 # Magis Housing Bot
 
