@@ -183,7 +183,3 @@ docker run -d --restart unless-stopped \
 - **Full TLS verification:** HTTPS certificate verification stays enabled on every request, with explicit timeouts.
 
 See [`SECURITY.md`](../SECURITY.md) for responsible disclosure instructions.
-
----
-
-The header photo in the README is AI-generated.
