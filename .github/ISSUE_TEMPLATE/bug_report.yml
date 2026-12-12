@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a bug or site-parsing problem in Magis Housing Bot.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `magisbot check --city Tilburg`
+        2. See error ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Magis Housing Bot version
+      description: Output of `magisbot --version`.
+      placeholder: "magisbot 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and Python version
+      placeholder: "Windows 11 (standalone exe) / macOS 15 Python 3.13"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output
+      description: Double-check that no Telegram bot token or personal chat ID is included.
+      render: text

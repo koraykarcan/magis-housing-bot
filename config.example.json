@@ -1,0 +1,19 @@
+{
+  "telegram_token": "123456789:replace-me",
+  "admin_chat_id": "987654321",
+  "recipients": [
+    {
+      "id": "987654321",
+      "name": "Me"
+    }
+  ],
+  "locations": [
+    "Tilburg",
+    "Eindhoven"
+  ],
+  "all_locations": false,
+  "check_interval": 60,
+  "max_price": null,
+  "min_size": null,
+  "excluded_keywords": []
+}

@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <title>
+   For rent - Magis Real Estate
+  </title>
+ </head>
+ <body>
+  <main wire:id="magis-for-rent-fixture">
+   <section id="filters">
+    <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="Show only available residences" wire:model.live.debounce.500ms="only_available">
+     <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+     </div>
+    </ui-checkbox>
+    <ui-checkbox-group class="*:data-flux-field:mb-3 [&amp;&gt;[data-flux-field]:has(&gt;[data-flux-description])]:mb-4 [&amp;&gt;[data-flux-field]:last-child]:mb-0!" data-flux-checkbox-group="" wire:model.live.debounce.500ms.self="locations">
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="'s-Hertogenbosch" value="'s-Hertogenbosch">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       's-Hertogenbosch
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="Amersfoort" value="Amersfoort">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       Amersfoort
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="Eindhoven" value="Eindhoven">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       Eindhoven
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="Rijswijk" value="Rijswijk">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       Rijswijk
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="Tilburg" value="Tilburg">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       Tilburg
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+    </ui-checkbox-group>
+    <ui-checkbox-group class="*:data-flux-field:mb-3 [&amp;&gt;[data-flux-field]:has(&gt;[data-flux-description])]:mb-4 [&amp;&gt;[data-flux-field]:last-child]:mb-0!" data-flux-checkbox-group="" wire:model.live.debounce.500ms.self="unit_types">
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="Studio" value="studio">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       Studio
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="2-room apartment" value="2-room apartment">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       2-room apartment
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="3-room apartment" value="3-room apartment">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       3-room apartment
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="Room in shared apartment" value="room in shared apartment">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       Room in shared apartment
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+    </ui-checkbox-group>
+    <ui-checkbox-group class="*:data-flux-field:mb-3 [&amp;&gt;[data-flux-field]:has(&gt;[data-flux-description])]:mb-4 [&amp;&gt;[data-flux-field]:last-child]:mb-0!" data-flux-checkbox-group="" wire:model.live.debounce.500ms.self="target_audiences">
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="Students" value="Students">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       Students
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+     <ui-field class="min-w-0 [&amp;:not(:has([data-flux-field])):has([data-flux-control][disabled])&gt;[data-flux-label]]:opacity-50 [&amp;:has(&gt;[data-flux-radio-group][disabled])&gt;[data-flux-label]]:opacity-50" data-flux-field="">
+      <ui-checkbox class="flex size-[1.125rem] rounded-[.3rem] mt-px outline-offset-2" data-flux-checkbox="" data-flux-control="" label="Starters" value="Starters">
+       <div class="shrink-0 size-[1.125rem] rounded-[.3rem]" data-flux-checkbox-indicator="">
+       </div>
+      </ui-checkbox>
+      <ui-label class="inline-flex items-center text-sm" data-flux-label="">
+       Starters
+      </ui-label>
+      <div aria-atomic="true" aria-live="polite" class="mt-3 text-sm font-medium text-red-500 dark:text-red-400 hidden" data-flux-error="" role="alert">
+      </div>
+     </ui-field>
+    </ui-checkbox-group>
+   </section>
+   <p class="font-medium mb-2">
+    2 available residences
+   </p>
+   <section id="listings">
+    <div class="relative my-6 flex w-full min-w-0">
+     <a class="flex flex-col grow" href="https://magisrealestate.com/for-rent/the-city/Shared%20Living%20Hub" wire:navigate="">
+      <div class="md:w-96 rounded-xl h-full max-h-[320px] relative lg:min-w-[400px] md:min-w-[300px] min-w-[200px] overflow-hidden">
+       <img alt="room in shared apartment Shared Living Hub" class="object-cover w-full rounded-t-lg h-full rounded-xl overflow-clip-unset min-h-[200px]" decoding="async" height="320" loading="lazy" src="https://magisrealestate.com/images/buildings/the_city/units/slh_livingroom.webp" width="400"/>
+      </div>
+      <div class="justify-between md:w-full w-80 py-4 leading-normal items-start mx-5 md:mx-0 md:ml-2 md:pr-8">
+       <div>
+        <div class="flex">
+         <h5 class="mb-0 text-2xl font-bold tracking-tight text-gray-900 inline">
+          The City
+          <span class="mx-1">
+           •
+          </span>
+          Shared Living Hub
+         </h5>
+         <div class="ml-4 mt-[2px]">
+         </div>
+        </div>
+        <p class="mb-0 font-normal text-gray-700">
+         <b>
+          Tilburg
+         </b>
+         , Reitseplein
+        </p>
+       </div>
+       <hr class="my-3 opacity-20 border-zinc-900"/>
+       <div class="grid grid-cols-2 w-full">
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Fully furnished
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Super single bed (120×200 cm)
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          11.8 - 14.3 m
+          <sup>
+           2
+          </sup>
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          floors 0 - 8
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Room in shared apartment
+         </p>
+        </div>
+       </div>
+       <hr class="my-3 border-zinc-900 opacity-20"/>
+       <div>
+        <p>
+         <span class="font-bold text-xl mr-2">
+          € 590,95 - € 639,69
+         </span>
+         per month excl.
+         <sup>
+          *
+         </sup>
+        </p>
+        <div class="mt-2">
+         <p class="text-sm">
+          <sup>
+           *
+          </sup>
+          service costs, furniture, utilities, internet &amp; TV amount to € 245,50 per month
+         </p>
+        </div>
+       </div>
+      </div>
+     </a>
+     <div class="absolute top-4 left-4 z-10 flex flex-wrap items-start gap-3">
+      <div class="text-white rounded-full py-1 px-4" style="background-color: #52b540">
+       <div class="flex flex-row space-x-2 items-center">
+        <p>
+         2 available
+        </p>
+       </div>
+      </div>
+      <div class="text-white rounded-full py-1 px-4 bg-violet-900">
+       <div class="flex flex-row space-x-2 items-center">
+        <p>
+         Students only
+        </p>
+       </div>
+      </div>
+     </div>
+    </div>
+    <div class="relative my-6 flex w-full min-w-0">
+     <a class="flex flex-col grow" href="https://magisrealestate.com/for-rent/novum/334" wire:navigate="">
+      <div class="md:w-96 rounded-xl h-full max-h-[320px] relative lg:min-w-[400px] md:min-w-[300px] min-w-[200px] overflow-hidden">
+       <img alt="studio 334" class="object-cover w-full rounded-t-lg h-full rounded-xl overflow-clip-unset min-h-[200px]" decoding="async" height="320" loading="lazy" src="https://magisrealestate.com/images/buildings/novum/units/Type_B_living.webp" width="400"/>
+      </div>
+      <div class="justify-between md:w-full w-80 py-4 leading-normal items-start mx-5 md:mx-0 md:ml-2 md:pr-8">
+       <div>
+        <div class="flex">
+         <h5 class="mb-0 text-2xl font-bold tracking-tight text-gray-900 inline">
+          Novum
+          <span class="mx-1">
+           •
+          </span>
+          studio 334
+         </h5>
+         <div class="ml-4 mt-[2px]">
+         </div>
+        </div>
+        <p class="mb-0 font-normal text-gray-700">
+         <b>
+          Rijswijk
+         </b>
+         , Bordewijkstraat
+        </p>
+       </div>
+       <hr class="my-3 opacity-20 border-zinc-900"/>
+       <div class="grid grid-cols-2 w-full">
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Padded (floor and curtains)
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Not furnished
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Balcony
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          22.60 m²
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          6th floor
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Airconditioning (cooling and heating)
+         </p>
+        </div>
+       </div>
+       <hr class="my-3 border-zinc-900 opacity-20"/>
+       <div>
+        <p>
+         <span class="font-bold text-xl mr-2">
+          € 932,93
+         </span>
+         per month excl.
+         <sup>
+          *
+         </sup>
+        </p>
+        <div class="mt-2">
+         <p class="text-sm">
+          <sup>
+           *
+          </sup>
+          service costs, furniture, utilities, internet &amp; TV amount to € 132,97 per month
+         </p>
+        </div>
+       </div>
+      </div>
+     </a>
+     <div class="absolute top-4 left-4 z-10 flex flex-wrap items-start gap-3">
+      <ui-dropdown data-flux-tooltip="" position="bottom start">
+       <button aria-label="Not available — what does this mean?" class="text-white rounded-full py-1 ps-4 pe-3 cursor-pointer transition-opacity hover:opacity-90" style="background-color: #cf1414" type="button">
+        <span class="flex flex-row space-x-2 items-center">
+         <span>
+          Not available
+         </span>
+        </span>
+       </button>
+       <div class="relative py-2 px-2.5" data-flux-tooltip-content="" popover="manual">
+        This residence is currently not available for rent.
+       </div>
+      </ui-dropdown>
+     </div>
+    </div>
+    <div class="relative my-6 flex w-full min-w-0">
+     <a class="flex flex-col grow" href="https://magisrealestate.com/for-rent/the-wing/5D" wire:navigate="">
+      <div class="md:w-96 rounded-xl h-full max-h-[320px] relative lg:min-w-[400px] md:min-w-[300px] min-w-[200px] overflow-hidden">
+       <img alt="2-room apartment 5D" class="object-cover w-full rounded-t-lg h-full rounded-xl overflow-clip-unset min-h-[200px]" decoding="async" height="320" loading="lazy" src="https://magisrealestate.com/images/buildings/the_wing/units/living.webp" width="400"/>
+      </div>
+      <div class="justify-between md:w-full w-80 py-4 leading-normal items-start mx-5 md:mx-0 md:ml-2 md:pr-8">
+       <div>
+        <div class="flex">
+         <h5 class="mb-0 text-2xl font-bold tracking-tight text-gray-900 inline">
+          The Wing
+          <span class="mx-1">
+           •
+          </span>
+          apartment 5D
+         </h5>
+         <div class="ml-4 mt-[2px]">
+         </div>
+        </div>
+        <p class="mb-0 font-normal text-gray-700">
+         <b>
+          Amersfoort
+         </b>
+         , Van Asch van Wijckstraat
+        </p>
+       </div>
+       <hr class="my-3 opacity-20 border-zinc-900"/>
+       <div class="grid grid-cols-2 w-full">
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Padded (floor and window coverings)
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Not furnished
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          External storage room
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          48.65 m²
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          2nd floor
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          2-room apartment
+         </p>
+        </div>
+       </div>
+       <hr class="my-3 border-zinc-900 opacity-20"/>
+       <div>
+        <p>
+         <span class="font-bold text-xl mr-2">
+          € 1.077,00
+         </span>
+         per month excl.
+         <sup>
+          *
+         </sup>
+        </p>
+        <div class="mt-2">
+         <p class="text-sm">
+          <sup>
+           *
+          </sup>
+          service costs amount to € 60,00 per month
+         </p>
+        </div>
+       </div>
+      </div>
+     </a>
+     <div class="absolute top-4 left-4 z-10 flex flex-wrap items-start gap-3">
+      <ui-dropdown data-flux-tooltip="" position="bottom start">
+       <button aria-label="Not available — what does this mean?" class="text-white rounded-full py-1 ps-4 pe-3 cursor-pointer transition-opacity hover:opacity-90" style="background-color: #cf1414" type="button">
+        <span class="flex flex-row space-x-2 items-center">
+         <span>
+          Not available
+         </span>
+        </span>
+       </button>
+       <div class="relative py-2 px-2.5" data-flux-tooltip-content="" popover="manual">
+        This residence is currently not available for rent.
+       </div>
+      </ui-dropdown>
+     </div>
+    </div>
+    <div class="relative my-6 flex w-full min-w-0">
+     <a class="flex flex-col grow" href="https://magisrealestate.com/for-rent/aalsterweg/127" wire:navigate="">
+      <div class="md:w-96 rounded-xl h-full max-h-[320px] relative lg:min-w-[400px] md:min-w-[300px] min-w-[200px] overflow-hidden">
+       <img alt="studio 127" class="object-cover w-full rounded-t-lg h-full rounded-xl overflow-clip-unset min-h-[200px]" decoding="async" height="320" loading="lazy" src="https://magisrealestate.com/images/buildings/aalsterweg_125/units/studio_example.webp" width="400"/>
+      </div>
+      <div class="justify-between md:w-full w-80 py-4 leading-normal items-start mx-5 md:mx-0 md:ml-2 md:pr-8">
+       <div>
+        <div class="flex">
+         <h5 class="mb-0 text-2xl font-bold tracking-tight text-gray-900 inline">
+          Aalsterweg 125 - 129
+          <span class="mx-1">
+           •
+          </span>
+          studio 127
+         </h5>
+        </div>
+        <p class="mb-0 font-normal text-gray-700">
+         <b>
+          Eindhoven
+         </b>
+         , Aalsterweg
+        </p>
+       </div>
+       <hr class="my-3 opacity-20 border-zinc-900"/>
+       <div class="grid grid-cols-2 w-full">
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Fully furnished
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          Single bed (90×200 cm)
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          30.00 m²
+         </p>
+        </div>
+        <div class="flex flex-row items-center py-1 gap-2">
+         <p>
+          1st floor
+         </p>
+        </div>
+       </div>
+       <hr class="my-3 border-zinc-900 opacity-20"/>
+       <div>
+        <p>
+         <span class="font-bold text-xl mr-2">
+          € 924,35
+         </span>
+         per month excl.
+         <sup>
+          *
+         </sup>
+        </p>
+        <div class="mt-2">
+         <p class="text-sm">
+          <sup>
+           *
+          </sup>
+          service costs, furniture, utilities, internet &amp; TV amount to € 345,00 per month
+         </p>
+        </div>
+       </div>
+      </div>
+     </a>
+     <div class="absolute top-4 left-4 z-10 flex flex-wrap items-start gap-3">
+      <ui-dropdown data-flux-tooltip="" position="bottom start">
+       <button aria-label="Not available — what does this mean?" class="text-white rounded-full py-1 ps-4 pe-3 cursor-pointer transition-opacity hover:opacity-90" style="background-color: #cf1414" type="button">
+        <span class="flex flex-row space-x-2 items-center">
+         <span>
+          Not available
+         </span>
+        </span>
+       </button>
+       <div class="relative py-2 px-2.5" data-flux-tooltip-content="" popover="manual">
+        This residence is currently not available for rent.
+       </div>
+      </ui-dropdown>
+     </div>
+    </div>
+   </section>
+   <nav aria-label="Pagination Navigation" class="flex items-center justify-between" role="navigation">
+    <div class="flex justify-between flex-1 sm:hidden">
+     <span>
+      <span class="relative inline-flex items-center">
+       « Previous
+      </span>
+     </span>
+     <span>
+      <button class="relative inline-flex items-center" dusk="nextPage.before" type="button" wire:click="nextPage('page')" wire:loading.attr="disabled" x-on:click="   ($el.closest('body') || document.querySelector('body')).scrollIntoView()">
+       Next »
+      </button>
+     </span>
+    </div>
+    <div class="hidden sm:flex-1 sm:flex sm:items-center sm:justify-between">
+     <div>
+      <p class="text-sm text-gray-700 leading-5 dark:text-gray-400">
+       <span>
+        Showing
+       </span>
+       <span class="font-medium">
+        1
+       </span>
+       <span>
+        to
+       </span>
+       <span class="font-medium">
+        12
+       </span>
+       <span>
+        of
+       </span>
+       <span class="font-medium">
+        1045
+       </span>
+       <span>
+        results
+       </span>
+      </p>
+     </div>
+     <div>
+      <span class="relative z-0 inline-flex rtl:flex-row-reverse rounded-md shadow-sm">
+       <span>
+        <span aria-disabled="true" aria-label="&amp;laquo; Previous">
+         <span aria-hidden="true" class="relative inline-flex items-center">
+         </span>
+        </span>
+       </span>
+       <span wire:key="paginator-page-page1">
+        <span aria-current="page">
+         <span class="relative inline-flex items-center">
+          1
+         </span>
+        </span>
+       </span>
+       <span wire:key="paginator-page-page2">
+        <button aria-label="Go to page 2" class="relative inline-flex items-center" type="button" wire:click="gotoPage(2, 'page')" x-on:click="   ($el.closest('body') || document.querySelector('body')).scrollIntoView()">
+         2
+        </button>
+       </span>
+       <span wire:key="paginator-page-page3">
+        <button aria-label="Go to page 3" class="relative inline-flex items-center" type="button" wire:click="gotoPage(3, 'page')" x-on:click="   ($el.closest('body') || document.querySelector('body')).scrollIntoView()">
+         3
+        </button>
+       </span>
+       <span wire:key="paginator-page-page4">
+        <button aria-label="Go to page 4" class="relative inline-flex items-center" type="button" wire:click="gotoPage(4, 'page')" x-on:click="   ($el.closest('body') || document.querySelector('body')).scrollIntoView()">
+         4
+        </button>
+       </span>
+       <span wire:key="paginator-page-page5">
+        <button aria-label="Go to page 5" class="relative inline-flex items-center" type="button" wire:click="gotoPage(5, 'page')" x-on:click="   ($el.closest('body') || document.querySelector('body')).scrollIntoView()">
+         5
+        </button>
+       </span>
+       <span wire:key="paginator-page-page6">
+        <button aria-label="Go to page 6" class="relative inline-flex items-center" type="button" wire:click="gotoPage(6, 'page')" x-on:click="   ($el.closest('body') || document.querySelector('body')).scrollIntoView()">
+         6
+        </button>
+       </span>
+       <span aria-disabled="true">
+        <span class="relative inline-flex items-center">
+         ...
+        </span>
+       </span>
+       <span wire:key="paginator-page-page87">
+        <button aria-label="Go to page 87" class="relative inline-flex items-center" type="button" wire:click="gotoPage(87, 'page')" x-on:click="   ($el.closest('body') || document.querySelector('body')).scrollIntoView()">
+         87
+        </button>
+       </span>
+       <span wire:key="paginator-page-page88">
+        <button aria-label="Go to page 88" class="relative inline-flex items-center" type="button" wire:click="gotoPage(88, 'page')" x-on:click="   ($el.closest('body') || document.querySelector('body')).scrollIntoView()">
+         88
+        </button>
+       </span>
+       <span>
+        <button aria-label="Next &amp;raquo;" class="relative inline-flex items-center" dusk="nextPage.after" type="button" wire:click="nextPage('page')" x-on:click="   ($el.closest('body') || document.querySelector('body')).scrollIntoView()">
+        </button>
+       </span>
+      </span>
+     </div>
+    </div>
+   </nav>
+  </main>
+ </body>
+</html>
